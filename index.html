@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Haven Lake — Private 5-Acre Lake Camp · Auberry, CA</title>
+<meta name="description" content="A private five-acre lake in the Sierra foothills. Group camping for up to 75 — boats, fishing, hot showers, outdoor kitchen, off-grid solar. Book on Hipcamp.">
+<meta property="og:title" content="Haven Lake — Private Lake Camp in the Sierra Foothills">
+<meta property="og:description" content="Five private acres of water, tall pines, and everything your group needs. Up to 75 guests.">
+<meta property="og:image" content="https://hipcamp-res.cloudinary.com/images/c_limit,f_auto,h_1200,q_60,w_1920/v1750829176/land-photos/srqxg3vketo2ma5gvujg/haven-lake-1-lake-side.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Albert+Sans:wght@400;500;600&family=Spline+Sans+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --pine:#16281f;
+  --pine-soft:#23392e;
+  --lake:#2e6f6c;
+  --lake-deep:#1d4a48;
+  --shallows:#e9f1ec;
+  --mist:#f4f8f5;
+  --ember:#e8a13d;
+  --ember-deep:#c97f1d;
+  --ink:#1b2420;
+  --ink-soft:#52605a;
+  --display:'Bricolage Grotesque',sans-serif;
+  --body:'Albert Sans',sans-serif;
+  --mono:'Spline Sans Mono',monospace;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:var(--body);color:var(--ink);background:var(--mist);line-height:1.6}
+img{display:block;max-width:100%}
+a{color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+
+/* ---------- nav ---------- */
+header{position:fixed;inset:0 0 auto 0;z-index:50;transition:background .3s,box-shadow .3s}
+header.solid{background:rgba(22,40,31,.96);box-shadow:0 1px 0 rgba(255,255,255,.08)}
+.nav{display:flex;align-items:center;justify-content:space-between;padding:18px 24px;max-width:1180px;margin:0 auto}
+.brand{font-family:var(--display);font-weight:800;font-size:1.15rem;letter-spacing:.04em;color:#fff;text-decoration:none;text-transform:uppercase}
+.brand span{color:var(--ember)}
+nav ul{display:flex;gap:28px;list-style:none;align-items:center}
+nav a{color:#fff;text-decoration:none;font-size:.92rem;font-weight:500;opacity:.85}
+nav a:hover,nav a:focus-visible{opacity:1}
+.btn{display:inline-block;background:var(--ember);color:var(--pine);font-weight:600;text-decoration:none;padding:11px 22px;border-radius:999px;font-size:.92rem;transition:transform .15s,background .15s}
+.btn:hover{background:#f3b259;transform:translateY(-1px)}
+.btn:focus-visible{outline:3px solid #fff;outline-offset:2px}
+.nav .btn{padding:9px 18px}
+@media(max-width:760px){nav ul li:not(:last-child){display:none}}
+
+/* ---------- hero ---------- */
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;color:#fff;isolation:isolate;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background:url('https://hipcamp-res.cloudinary.com/images/f_auto,c_limit,w_2000,q_auto/v1750829176/land-photos/srqxg3vketo2ma5gvujg/haven-lake-1-lake-side.jpg') center/cover no-repeat;z-index:-2}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(22,40,31,.55) 0%,rgba(22,40,31,.1) 40%,rgba(22,40,31,.78) 100%);z-index:-1}
+.hero-inner{width:100%;max-width:1180px;margin:0 auto;padding:0 24px 56px}
+.eyebrow{font-family:var(--mono);font-size:.8rem;letter-spacing:.18em;text-transform:uppercase;color:var(--ember);margin-bottom:14px}
+.wordmark{font-family:var(--display);font-weight:800;font-size:clamp(3.2rem,11vw,8.5rem);line-height:.95;letter-spacing:-.01em;text-transform:uppercase}
+.reflection{font-family:var(--display);font-weight:800;font-size:clamp(3.2rem,11vw,8.5rem);line-height:.95;letter-spacing:-.01em;text-transform:uppercase;transform:scaleY(-1);background:linear-gradient(0deg,rgba(255,255,255,.28),rgba(255,255,255,0) 75%);-webkit-background-clip:text;background-clip:text;color:transparent;filter:blur(1.5px);user-select:none;pointer-events:none;animation:ripple 7s ease-in-out infinite;margin-top:-6px}
+@keyframes ripple{0%,100%{transform:scaleY(-1) skewX(0deg)}50%{transform:scaleY(-1) skewX(1.4deg) translateX(3px)}}
+@media(prefers-reduced-motion:reduce){.reflection{animation:none}html{scroll-behavior:auto}}
+.hero-sub{max-width:560px;font-size:1.1rem;margin:20px 0 28px;color:rgba(255,255,255,.92)}
+.hero-ctas{display:flex;gap:14px;flex-wrap:wrap;align-items:center}
+.btn-ghost{display:inline-block;color:#fff;text-decoration:none;font-weight:600;font-size:.92rem;padding:11px 22px;border:1.5px solid rgba(255,255,255,.55);border-radius:999px;transition:border-color .15s,background .15s}
+.btn-ghost:hover{border-color:#fff;background:rgba(255,255,255,.08)}
+
+/* ---------- facts strip ---------- */
+.facts{background:var(--pine);color:#fff}
+.facts-grid{display:grid;grid-template-columns:repeat(4,1fr);max-width:1180px;margin:0 auto}
+.fact{padding:30px 24px;border-left:1px solid rgba(255,255,255,.1)}
+.fact:first-child{border-left:none}
+.fact b{font-family:var(--display);font-weight:800;font-size:2rem;display:block;line-height:1.1}
+.fact small{font-family:var(--mono);font-size:.74rem;letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.65)}
+@media(max-width:760px){.facts-grid{grid-template-columns:repeat(2,1fr)}.fact{border-left:none;border-top:1px solid rgba(255,255,255,.1)}}
+
+/* ---------- sections ---------- */
+section{padding:88px 0}
+.kicker{font-family:var(--mono);font-size:.8rem;letter-spacing:.18em;text-transform:uppercase;color:var(--lake);margin-bottom:12px}
+h2{font-family:var(--display);font-weight:800;font-size:clamp(1.9rem,4vw,2.8rem);line-height:1.1;letter-spacing:-.01em;margin-bottom:18px}
+.lede{font-size:1.12rem;color:var(--ink-soft);max-width:640px}
+
+/* about */
+.about-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:center}
+.about-grid img{border-radius:14px;box-shadow:0 18px 50px -18px rgba(22,40,31,.35)}
+@media(max-width:860px){.about-grid{grid-template-columns:1fr}}
+
+/* amenities */
+.amenities{background:var(--shallows)}
+.amenity-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:40px}
+.amenity{background:#fff;border-radius:12px;padding:24px;border:1px solid rgba(46,111,108,.14)}
+.amenity h3{font-family:var(--display);font-weight:600;font-size:1.08rem;margin-bottom:6px;color:var(--lake-deep)}
+.amenity p{font-size:.94rem;color:var(--ink-soft)}
+.amenity .tag{font-family:var(--mono);font-size:.68rem;letter-spacing:.12em;text-transform:uppercase;color:var(--ember-deep);display:block;margin-bottom:10px}
+@media(max-width:860px){.amenity-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){.amenity-grid{grid-template-columns:1fr}}
+
+/* gallery */
+.gallery-grid{display:grid;grid-template-columns:repeat(3,1fr);grid-auto-rows:230px;gap:14px;margin-top:40px}
+.gallery-grid img{width:100%;height:100%;object-fit:cover;border-radius:10px}
+.gallery-grid .tall{grid-row:span 2}
+@media(max-width:760px){.gallery-grid{grid-template-columns:repeat(2,1fr);grid-auto-rows:180px}}
+
+/* reviews */
+.reviews{background:var(--pine);color:#fff}
+.reviews .kicker{color:var(--ember)}
+.review-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:40px}
+.review{background:var(--pine-soft);border-radius:12px;padding:26px;display:flex;flex-direction:column;gap:14px}
+.review p{font-size:1rem;line-height:1.55}
+.review footer{font-family:var(--mono);font-size:.76rem;letter-spacing:.1em;text-transform:uppercase;color:rgba(255,255,255,.6);margin-top:auto}
+.stars{color:var(--ember);letter-spacing:.15em;font-size:.85rem}
+@media(max-width:860px){.review-grid{grid-template-columns:1fr}}
+
+/* book */
+.book{text-align:center}
+.book .lede{margin:0 auto 30px}
+.price{font-family:var(--display);font-weight:800;font-size:1.3rem;color:var(--lake-deep);margin-bottom:6px}
+.price small{font-family:var(--body);font-weight:500;color:var(--ink-soft);font-size:.9rem}
+.book .btn{font-size:1.05rem;padding:15px 34px}
+.fineprint{font-size:.85rem;color:var(--ink-soft);margin-top:18px}
+
+/* footer */
+.foot{background:var(--lake-deep);color:rgba(255,255,255,.8);padding:34px 0;font-size:.88rem}
+.foot .wrap{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
+.foot a{color:#fff}
+</style>
+</head>
+<body>
+
+<header id="hdr">
+  <div class="nav">
+    <a class="brand" href="#top">Haven<span>Lake</span></a>
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="#lake">The Lake</a></li>
+        <li><a href="#amenities">Amenities</a></li>
+        <li><a href="#gallery">Photos</a></li>
+        <li><a href="#reviews">Reviews</a></li>
+        <li><a class="btn" href="https://www.hipcamp.com/en-US/land/california-haven-lake-1-9mxh19jw" target="_blank" rel="noopener">Book on Hipcamp</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <div class="hero">
+    <div class="hero-inner">
+      <p class="eyebrow">Auberry, California · Sierra Foothills</p>
+      <h1 class="wordmark">Haven Lake</h1>
+      <div class="reflection" aria-hidden="true">Haven Lake</div>
+      <p class="hero-sub">A private five-acre lake, tall pines, and room for everyone you know. One booking, the whole place to yourselves.</p>
+      <div class="hero-ctas">
+        <a class="btn" href="https://www.hipcamp.com/en-US/land/california-haven-lake-1-9mxh19jw" target="_blank" rel="noopener">Check availability</a>
+        <a class="btn-ghost" href="#lake">Explore the property</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="facts" aria-label="Quick facts">
+    <div class="facts-grid">
+      <div class="fact"><b>75</b><small>Guests max</small></div>
+      <div class="fact"><b>5 acres</b><small>Private lake</small></div>
+      <div class="fact"><b>100%</b><small>Recommend on Hipcamp</small></div>
+      <div class="fact"><b>1 group</b><small>At a time — all yours</small></div>
+    </div>
+  </div>
+
+  <section id="lake">
+    <div class="wrap about-grid">
+      <div>
+        <p class="kicker">The Lake</p>
+        <h2>Five acres of water, zero other people</h2>
+        <p class="lede" style="margin-bottom:16px">Kayaks, canoes, and a paddle boat are waiting at the dock — life jackets included, kid sizes too. The lake is stocked with largemouth bass and bluegill (catch and release), and rods and tackle are on site if you didn't bring your own.</p>
+        <p class="lede">Around the water: a vast meadow, shaded tent areas under tall pines, miles of trails through the forest, and open sky for stargazing once the campfire burns down.</p>
+      </div>
+      <img src="https://hipcamp-res.cloudinary.com/images/f_auto,c_limit,w_1200,q_auto/v1750829108/land-photos/zbtyle4assikv9ooc1mz/haven-lake-1-lake-side.jpg" alt="Calm water of Haven Lake ringed by pines" loading="lazy">
+    </div>
+  </section>
+
+  <section class="amenities" id="amenities">
+    <div class="wrap">
+      <p class="kicker">Base Camp</p>
+      <h2>Camp like you mean it</h2>
+      <p class="lede">This isn't a bare patch of dirt. The camp is built out for big groups that want to cook, swim, and stay a while.</p>
+      <div class="amenity-grid">
+        <div class="amenity"><span class="tag">Kitchen</span><h3>Full outdoor kitchen</h3><p>Running water, prep space, and three large propane BBQ grills. Feed forty without breaking a sweat.</p></div>
+        <div class="amenity"><span class="tag">Fire</span><h3>6-ft firepit &amp; pizza oven</h3><p>A six-foot wood firepit for the whole circle, plus a wood-fired pizza oven. Campfires allowed.</p></div>
+        <div class="amenity"><span class="tag">Comfort</span><h3>Unlimited hot showers</h3><p>Free, unlimited showers. Yes, really — even on day three of a group trip.</p></div>
+        <div class="amenity"><span class="tag">Power</span><h3>Off-grid solar</h3><p>Charge phones and laptops, run appliances, and keep the lights on all night — entirely on battery and sun.</p></div>
+        <div class="amenity"><span class="tag">Cold</span><h3>Free ice machine</h3><p>Up to 60 lbs of ice per day. Coolers stay cold, drinks stay colder.</p></div>
+        <div class="amenity"><span class="tag">Fun</span><h3>Cotton candy machine</h3><p>Free to use. The single most popular amenity with anyone under twelve.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="gallery">
+    <div class="wrap">
+      <p class="kicker">Photos</p>
+      <h2>Around the property</h2>
+      <div class="gallery-grid">
+        <img class="tall" src="https://hipcamp-res.cloudinary.com/images/f_auto,c_limit,w_1200,q_auto/v1750829176/land-photos/srqxg3vketo2ma5gvujg/haven-lake-1-lake-side.jpg" alt="Lakeside view at Haven Lake" loading="lazy">
+        <img src="https://hipcamp-res.cloudinary.com/images/f_auto,c_limit,w_1200,q_auto/v1750829223/land-photos/nfduzrdsp968ymxkwwkj/haven-lake-1.jpg" alt="Forest and meadow at Haven Lake" loading="lazy">
+        <img src="https://hipcamp-res.cloudinary.com/images/f_auto,c_limit,w_1200,q_auto/v1750829472/land-photos/ihap6jsnvuwezymflu0g/haven-lake-1.jpg" alt="Campsite under the pines" loading="lazy">
+        <img src="https://hipcamp-res.cloudinary.com/f_auto,c_limit,w_1200,q_auto/v1750901079/land-photos/dwp3j1gnih1fboikez2z.jpg" alt="Haven Lake property" loading="lazy">
+        <img src="https://hipcamp-res.cloudinary.com/images/f_auto,c_limit,w_1200,q_auto/v1750829468/land-photos/pfp7plxhaxz4sjg8wgjy/haven-lake-1-lake-side.jpg" alt="Water's edge at Haven Lake" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <section class="reviews" id="reviews">
+    <div class="wrap">
+      <p class="kicker">Guest Reviews · Hipcamp</p>
+      <h2>10 ratings. 100% recommend.</h2>
+      <div class="review-grid">
+        <article class="review">
+          <span class="stars" aria-label="5 stars">★★★★★</span>
+          <p>"Beautiful lake and amazing sunsets. Excellent hyper responsive host."</p>
+          <footer>Steven H. — Sep 2025</footer>
+        </article>
+        <article class="review">
+          <span class="stars" aria-label="5 stars">★★★★★</span>
+          <p>"The kids spent the whole time in the water and were never bored."</p>
+          <footer>Joe F. — Group of 40</footer>
+        </article>
+        <article class="review">
+          <span class="stars" aria-label="5 stars">★★★★★</span>
+          <p>"The space and host are amazing… my only fear is it will always be booked."</p>
+          <footer>Joe F. — Sep 2024</footer>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="book" id="book">
+    <div class="wrap">
+      <p class="kicker">Reserve</p>
+      <h2>The whole lake. Your whole crew.</h2>
+      <p class="lede">RV and tent friendly (vehicles under 30 ft), pets welcome, potable water on site. Hosted by Summer — Hipcamp Star Host, staff-verified.</p>
+      <p class="price">From $500 / night <small>· instant book</small></p>
+      <a class="btn" href="https://www.hipcamp.com/en-US/land/california-haven-lake-1-9mxh19jw" target="_blank" rel="noopener">Book Haven Lake on Hipcamp</a>
+      <p class="fineprint">Exact address shared after booking. Auberry, Fresno County, California.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div>© <span id="yr"></span> Haven Lake · Auberry, CA</div>
+    <div><a href="https://www.hipcamp.com/en-US/land/california-haven-lake-1-9mxh19jw" target="_blank" rel="noopener">View listing on Hipcamp →</a></div>
+  </div>
+</footer>
+
+<script>
+document.getElementById('yr').textContent = new Date().getFullYear();
+const hdr = document.getElementById('hdr');
+addEventListener('scroll', () => hdr.classList.toggle('solid', scrollY > 60), {passive:true});
+</script>
+</body>
+</html>
